@@ -1,1 +1,1 @@
-Home
+## A write-up: [Complete analysis of results](https://github.com/ibackus/okcupid-gender-prediction/wiki/okcupid_gender_prediction.pdf)
